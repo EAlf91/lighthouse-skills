@@ -2,7 +2,6 @@
 name: idp-templating
 description: Templates IDP-related files and ensures consistency across repositories.
 model: Claude Sonnet 4.6 (copilot)
-tools: [read, grep, curl, git]
 ---
 
 - check https://github.com/OttoPaymentHub/lighthouse_idp-github-repositories/blob/main/.github/workflows/onboard-tenant.yml on how templating works
