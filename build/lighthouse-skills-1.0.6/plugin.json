@@ -1,0 +1,9 @@
+{
+  "name": "lighthouse-skills",
+  "version": "1.0.6",
+  "description": "APM project for lighthouse-skills",
+  "author": {
+    "name": "eric.brandt@og1o.de"
+  },
+  "license": "MIT"
+}
