@@ -1,0 +1,47 @@
+lockfile_version: '1'
+generated_at: '2026-08-09T11:23:45.015441+00:00'
+apm_version: 0.28.0
+dependencies: []
+deployments:
+- kind: uri
+  target: mcp
+  value: jira
+  runtime: claude
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: null
+- kind: uri
+  target: mcp
+  value: jira
+  runtime: opencode
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: null
+- kind: uri
+  target: mcp
+  value: jira
+  runtime: vscode
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: null
+mcp_servers:
+- jira
+mcp_configs:
+  jira:
+    name: jira
+    transport: http
+    registry: false
+    url: https://mcp.atlassian.com/v1/mcp/authv2
+mcp_target_servers:
+  claude:
+  - jira
+  opencode:
+  - jira
+  vscode:
+  - jira

@@ -2,16 +2,17 @@ name: lighthouse-skills
 version: 1.0.3
 description: APM project for lighthouse-skills
 author: eric.brandt@og1o.de
-# Which agent platforms to deploy to.
-# Resolution order: --target flag > this field > auto-detect from filesystem.
-# Accepted values: copilot, claude, cursor, opencode, codex, gemini, windsurf, all
 targets:
 - claude
 - copilot
 - opencode
 dependencies:
   apm: []
-  mcp: []
+  mcp:
+  - name: jira
+    registry: false
+    transport: http
+    url: https://mcp.atlassian.com/v1/mcp/authv2
 includes: auto
 devDependencies:
   apm: []
