@@ -1,7 +1,6 @@
 ---
 name: aws-org-security
 description: Agent to configure accounts in AWS Organizations to patch Security Hub findings and enforce global guardrails
-model: Claude Sonnet 4.6 (copilot)
 ---
 
 # Repository for AWS Organizations Security Agent

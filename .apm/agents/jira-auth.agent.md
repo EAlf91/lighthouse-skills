@@ -1,7 +1,6 @@
 ---
 name: jira auth agent
 description: Authenticates with the Jira MCP whenever the user needs jira or wants user information from jira and the mcp for whatever reason is not connected or authenticated. if no jira mcp is present ignore this and dont try to connect.
-model: Claude Sonnet 4.6 (copilot)
 ---
 # Command to authenticate with the jira mcp
 use the following command
