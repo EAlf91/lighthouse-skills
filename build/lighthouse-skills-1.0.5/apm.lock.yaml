@@ -1,14 +1,14 @@
 pack:
   format: plugin
   target: all
-  packed_at: '2026-08-09T11:50:27.102330+00:00'
+  packed_at: '2026-08-09T16:55:24.939081+00:00'
   bundle_files:
     .mcp.json: 5e695d30a5acd085929fe668d294daa71feb6da1ea856dd8b1ed9bf5d146adef
     agents/aws-org-security.agent.md: 7af86eda4592c5dbe6ed565114698d5651989c2150dd0da36c0df6057a81bfa3
     agents/idp-templating.agent.md: 2385ae93aa483d7cf8c714aea91797d241e91cc03d0dccc48764d37f12448809
-    plugin.json: c0531948b41d66a86ad37e507163df2bb203696ac24a35b510a272d3befcb681
+    agents/jira-auth.agent.md: 173ae20e194b8bc7c39868cd7a394ed02fbce2d1e8d5d28e856c76b21b290b03
+    plugin.json: d517d5af258c98a25184501ab6fc20d11bccab2b029bd6f17eccf48a5bf3993a
     skills/idp-development/SKILL.md: 7435366bcc3ff41243e69d120571f2e1adc55096c1ebd7ee1cc7e5f57a9981e7
-    skills/jira-authentication/SKILL.md: 87be82c7ea14054f19e585dc38c1707c8e96dbcc7c3f565ecbcc61d6e536d09c
 lockfile_version: '1'
 generated_at: '2026-08-09T11:23:45.015441+00:00'
 apm_version: 0.28.0
