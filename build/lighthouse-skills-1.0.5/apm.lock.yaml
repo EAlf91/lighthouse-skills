@@ -1,0 +1,58 @@
+pack:
+  format: plugin
+  target: all
+  packed_at: '2026-08-09T11:50:27.102330+00:00'
+  bundle_files:
+    .mcp.json: 5e695d30a5acd085929fe668d294daa71feb6da1ea856dd8b1ed9bf5d146adef
+    agents/aws-org-security.agent.md: 7af86eda4592c5dbe6ed565114698d5651989c2150dd0da36c0df6057a81bfa3
+    agents/idp-templating.agent.md: 2385ae93aa483d7cf8c714aea91797d241e91cc03d0dccc48764d37f12448809
+    plugin.json: c0531948b41d66a86ad37e507163df2bb203696ac24a35b510a272d3befcb681
+    skills/idp-development/SKILL.md: 7435366bcc3ff41243e69d120571f2e1adc55096c1ebd7ee1cc7e5f57a9981e7
+    skills/jira-authentication/SKILL.md: 87be82c7ea14054f19e585dc38c1707c8e96dbcc7c3f565ecbcc61d6e536d09c
+lockfile_version: '1'
+generated_at: '2026-08-09T11:23:45.015441+00:00'
+apm_version: 0.28.0
+dependencies: []
+deployments:
+- kind: uri
+  target: mcp
+  value: jira
+  runtime: claude
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: null
+- kind: uri
+  target: mcp
+  value: jira
+  runtime: opencode
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: null
+- kind: uri
+  target: mcp
+  value: jira
+  runtime: vscode
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: null
+mcp_servers:
+- jira
+mcp_configs:
+  jira:
+    name: jira
+    transport: http
+    registry: false
+    url: https://mcp.atlassian.com/v1/mcp/authv2
+mcp_target_servers:
+  claude:
+  - jira
+  opencode:
+  - jira
+  vscode:
+  - jira
