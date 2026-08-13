@@ -1,0 +1,24 @@
+pack:
+  format: plugin
+  target: vscode
+  packed_at: '2026-08-13T06:06:52.038558+00:00'
+  bundle_files:
+    .mcp.json: 50939c16dc9fbe5d998c62b1a7123cad55be1e127380ae669768dd3fb7c0a2d6
+    agents/aws-org-security.agent.md: 01611f4da495619e70670e2f0ee0c319bd2dcd4291a1dc42679feee705beb9f2
+    agents/idp-templating.agent.md: 470a1badd0ede3652a5afb58fcd83f6a87411eb48c42b056771901ac9d6c3a5b
+    agents/jira-auth.agent.md: 2e116b727c39bac90bbb7d8650be8988f4b282d87fbffe2bc5c446671c6798ac
+    plugin.json: 2807d3c400a6abcf78e57271a10577214c0a290d0cb83be1adfeee5649827d12
+    skills/aws-iac-security-findings/SKILL.md: ee2f1540b7c271734791f9f2ec5b6bfa0c4b8d785862fd1b5c6ec4500880f552
+    skills/idp-development/SKILL.md: da0e9bf947507b046bd3bd54b49cef6d6aab77a93b983d04b885323e2b915c95
+lockfile_version: '1'
+generated_at: '2026-08-09T11:23:45.015441+00:00'
+apm_version: 0.28.0
+dependencies: []
+mcp_servers:
+- jira
+mcp_configs:
+  jira:
+    name: jira
+    transport: http
+    registry: false
+    url: https://mcp.atlassian.com/v1/mcp/authv2
