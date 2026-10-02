@@ -1,6 +1,6 @@
 {
   "name": "lighthouse-skills",
-  "version": "1.0.4",
+  "version": "1.0.10",
   "description": "APM project for lighthouse-skills",
   "author": {
     "name": "eric.brandt@og1o.de"
@@ -9,6 +9,14 @@
     "jira": {
       "type": "http",
       "url": "https://mcp.atlassian.com/v1/mcp/authv2"
+    },
+    "codegraph": {
+      "type": "stdio",
+      "command": "codegraph",
+      "args": [
+        "serve",
+        "--mcp"
+      ]
     }
   }
 }

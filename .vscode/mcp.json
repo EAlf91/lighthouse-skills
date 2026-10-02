@@ -4,6 +4,14 @@
       "type": "http",
       "url": "https://mcp.atlassian.com/v1/mcp/authv2",
       "headers": {}
+    },
+    "codegraph": {
+      "type": "stdio",
+      "command": "codegraph",
+      "args": [
+        "serve",
+        "--mcp"
+      ]
     }
   },
   "inputs": []

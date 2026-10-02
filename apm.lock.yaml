@@ -1,12 +1,30 @@
 lockfile_version: '1'
-generated_at: '2026-08-09T11:23:45.015441+00:00'
+generated_at: '2026-10-02T05:46:07.762771+00:00'
 apm_version: 0.28.0
 dependencies: []
 deployments:
 - kind: uri
   target: mcp
+  value: codegraph
+  runtime: claude
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: null
+- kind: uri
+  target: mcp
   value: jira
   runtime: claude
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: null
+- kind: uri
+  target: mcp
+  value: codegraph
+  runtime: opencode
   scope: project
   owners:
   - .
@@ -23,6 +41,15 @@ deployments:
   content_hash: null
 - kind: uri
   target: mcp
+  value: codegraph
+  runtime: vscode
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: null
+- kind: uri
+  target: mcp
   value: jira
   runtime: vscode
   scope: project
@@ -31,8 +58,17 @@ deployments:
   active_owner: .
   content_hash: null
 mcp_servers:
+- codegraph
 - jira
 mcp_configs:
+  codegraph:
+    name: codegraph
+    transport: stdio
+    args:
+    - serve
+    - --mcp
+    registry: false
+    command: codegraph
   jira:
     name: jira
     transport: http
@@ -40,8 +76,11 @@ mcp_configs:
     url: https://mcp.atlassian.com/v1/mcp/authv2
 mcp_target_servers:
   claude:
+  - codegraph
   - jira
   opencode:
+  - codegraph
   - jira
   vscode:
+  - codegraph
   - jira
