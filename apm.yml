@@ -13,6 +13,13 @@ dependencies:
     registry: false
     transport: http
     url: https://mcp.atlassian.com/v1/mcp/authv2
+  - name: codegraph
+    registry: false
+    transport: stdio
+    command: codegraph
+    args:
+    - serve
+    - --mcp
 includes: auto
 devDependencies:
   apm: []
